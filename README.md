@@ -20,5 +20,7 @@ This course gave me my first hands-on experience with computer programming and h
 
 Learning Python has inspired me to continue developing my programming skills expand my knowledge of computer science, and explore additional programming languages.
 
+
+
 **This repository represents the beginning of my programming journey and the foundation I'm continuing to build upon in the study of other programming languages.**
 
